@@ -16,7 +16,7 @@ XMod einfach nur als Programmiersprache verwenden. Für diesen Fall gibt es eine
 
 ## Links
 
-- [Einführung](../Einführung)
-- [Allgemeine Referenz](../Referenz)
+- [Einführung](./Einführung)
+- [Allgemeine Referenz](./Referenz)
 - Syntax-Referenz **XML-Parser**
-- Syntax-Referenz [**Nativ-Parser**](../Nativ-Parser)
+- Syntax-Referenz [**Nativ-Parser**](./Nativ-Parser)
